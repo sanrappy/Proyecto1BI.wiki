@@ -1,7 +1,7 @@
 # Entregables
 
-[Notebook:](https://colab.research.google.com/drive/14Budj88X530c0_XMabGdjDJyNSlalAmG#scrollTo=V2fjJpOTw3pH)
+[Notebook ejecutado](https://colab.research.google.com/drive/14Budj88X530c0_XMabGdjDJyNSlalAmG#scrollTo=V2fjJpOTw3pH)
 
-Informe:
+[Documento]
 
-Link al video:
+[Video explicando el proyecto y los resultados](https://www.youtube.com/watch?v=dhtvFLPmxCg)
