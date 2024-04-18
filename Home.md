@@ -5,3 +5,5 @@
 [Documento](https://uniandes-my.sharepoint.com/personal/n_murillof_uniandes_edu_co/Documents/Proyecto%201.pdf?login_hint=n.murillof%40uniandes.edu.co)
 
 [Video explicando el proyecto y los resultados](https://www.youtube.com/watch?v=dhtvFLPmxCg)
+
+[Documento con permiso](https://uniandes-my.sharepoint.com/:b:/g/personal/n_murillof_uniandes_edu_co/EffFTOJgWRRNtbGI99srbS4B07Uc-MUuHtnvF6sItvxIeg?e=bDX3cz)
