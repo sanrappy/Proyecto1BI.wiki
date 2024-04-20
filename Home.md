@@ -1,6 +1,6 @@
 # Entregables
 
-### Etapa 1
+## Etapa 1
 
 [Notebook ejecutado](https://colab.research.google.com/drive/14Budj88X530c0_XMabGdjDJyNSlalAmG#scrollTo=V2fjJpOTw3pH)
 
@@ -10,4 +10,9 @@
 
 [Documento con permiso](https://uniandes-my.sharepoint.com/:b:/g/personal/n_murillof_uniandes_edu_co/EffFTOJgWRRNtbGI99srbS4B07Uc-MUuHtnvF6sItvxIeg?e=bDX3cz)
 
-### Etapa 2
+
+## Etapa 2
+
+[Documento]
+
+[Video descripción, visualización e interacción del usuario final con la aplicación](https://youtu.be/elblpCkiFhY)
