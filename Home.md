@@ -13,6 +13,6 @@
 
 ## Etapa 2
 
-[Documento]
+[Documento]()
 
 [Video descripción, visualización e interacción del usuario final con la aplicación](https://youtu.be/elblpCkiFhY)
