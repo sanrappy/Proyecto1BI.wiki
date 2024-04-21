@@ -13,6 +13,6 @@
 
 ## Etapa 2
 
-[Documento]()
+[Documento](https://uniandes-my.sharepoint.com/:b:/g/personal/n_murillof_uniandes_edu_co/EffRzNUfBVpBk9QK6_MTopwBvuvACqpFEu-yhOSmZ_x7Qg?e=0cy9c0)
 
 [Video descripción, visualización e interacción del usuario final con la aplicación](https://youtu.be/elblpCkiFhY)
